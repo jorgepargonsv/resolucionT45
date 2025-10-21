@@ -1,6 +1,0 @@
-#quito la carpeta bin
-bin/
-#quito cualquier archovo que empiece pòr .
-.*
-#quito la carpeta .settings
-.settings/
